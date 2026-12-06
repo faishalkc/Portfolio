@@ -28,8 +28,15 @@ export default function Experience() {
               <div className="text-gray-400 text-xs/5 uppercase tracking-wider mb-1">
                 {exp.period}
               </div>
-              <div className="text-sm font-semibold text-gray-700 dark:text-gray-300">
-                {exp.role}
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="text-sm font-semibold text-gray-700 dark:text-gray-300">
+                  {exp.role}
+                </span>
+                {exp.employmentType && (
+                  <span className="inline-flex items-center px-2 py-0.5 text-[11px] font-medium rounded-full bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400 border border-gray-200/80 dark:border-gray-700/80">
+                    {exp.employmentType}
+                  </span>
+                )}
               </div>
               <div className="text-lg font-medium text-gray-700 dark:text-gray-300 mt-0.5">
                 {exp.company}

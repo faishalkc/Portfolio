@@ -274,10 +274,23 @@ export const skillCategories = [
 
 export const experienceData = [
   {
+    period: "Jun 2026 - Present",
+    role: "Administrative Officer",
+    employmentType: "Full-time",
+    company: "Kantor Notaris & PPAT Iskandar, SH",
+    location: "Singkawang, West Kalimantan, Indonesia",
+    tasks: [
+      "Prepared, organized, and managed legal and administrative documents to support daily notarial office operations.",
+      "Reviewed document completeness and accuracy, and handled printing, scanning, digitization, and filing of physical and digital records.",
+      "Maintained systematic document records and ensured the confidentiality and proper handling of legal documents.",
+    ],
+  },
+  {
     period: "Jun 2024 - Jul 2024",
-    role: "Full-Stack Web Developer (Intern)",
+    role: "Full-Stack Web Developer",
+    employmentType: "Internship",
     company: "Balai Desa Punggur Kecil",
-    location: "Kubu Raya, Indonesia",
+    location: "Kubu Raya, West Kalimantan, Indonesia",
     tasks: [
       "Developed a Village Information System website for Punggur Kecil to support the digitalization of village public services and improve community access to information.",
       "Provided features such as village profiles, news updates, announcements, and community information with a user-friendly interface.",
