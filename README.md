@@ -63,9 +63,9 @@ This website serves as a central place to showcase my professional profile, tech
 
 ### Libraries
 
-* ![Iconify](https://img.shields.io/badge/Iconify-1769AA?style=flat-square\&logo=iconify\&logoColor=white) **Iconify** — Comprehensive icon framework
-* ![Lucide](https://img.shields.io/badge/Lucide_Icons-F56565?style=flat-square\&logo=icon\&logoColor=white) **Lucide React** — Clean & consistent iconography
-* ![Motion](https://img.shields.io/badge/Motion-0055FF?style=flat-square\&logo=framer\&logoColor=white) **Motion** — Fluid animations and micro-interactions
+* **Iconify** — Comprehensive icon framework
+* **Lucide React** — Clean & consistent iconography
+* **Motion** — Fluid animations and micro-interactions
 
 ---
 
