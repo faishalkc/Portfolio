@@ -288,6 +288,18 @@ export const experienceData = [
 
 export const projectsData = [
   {
+    id: 9,
+    title: "Wakanime Watchlist Manager",
+    category: "Mobile App Development",
+    description:
+      "An offline-first anime watchlist application for Android, featuring seasonal anime browsing, personal watchlist management, and weekly airing schedules.",
+    tags: ["Flutter", "Dart", "SQLite"],
+    metrics: "2026",
+    link: "https://github.com/faishalkc/Wakanime",
+    image:
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_02C0u9fYcLi5D6e-sBwFfix2R1CzkFD_6-wA1KgFVO51V4KZ1WxyZuKp3sJZ7ng4ueT-urlPz70fg5LDIudGJYgo62ZYPwISb17bc6guD4Im4GEFGG7cRCPcmOgwo0nEe87xb7yEQJbFG7uys2cLpKzeLgcAIAy7QdRokReJQDf6myQF6IupXPY4aXo/s1600/Wakanime%20App%20Promotional%20Mockup.png",
+  },
+  {
     id: 8,
     title: "Multiplatform Calculator Application",
     category: "Desktop & Mobile Application",
